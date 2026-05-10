@@ -232,3 +232,23 @@ export default function PortfolioWebsite() {
     </div>
   );
 }
+<section className="py-16">
+  <h2 className="text-2xl font-semibold">Research Profile</h2>
+
+  <div className="mt-6 p-6 border rounded-2xl bg-white/5 backdrop-blur">
+    <h3 className="text-xl font-medium">Google Scholar</h3>
+    
+    <p className="text-gray-400 mt-2">
+      Publications, citations, and academic impact across AI systems and machine learning research.
+    </p>
+
+    <a
+      href="https://scholar.google.com/citations?user=TuYlqLwAAAAJ&hl=en"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-block mt-4 px-4 py-2 rounded-xl bg-black text-white hover:opacity-80"
+    >
+      View Google Scholar Profile
+    </a>
+  </div>
+</section>
